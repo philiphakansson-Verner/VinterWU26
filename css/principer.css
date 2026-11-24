@@ -1,52 +1,60 @@
 main{
+display: grid;
 grid-template-areas: 
 'hd nv'
-'se1 co1'
-'se2 co2'
-'se3 co3'
-'ft ft';
+'se1 se1'
+'se1 se1'
+'se1 se1'
+'ft  ft';
 height: 200vh;
-width: 95%;
+width: 100%;
 gap: 20px;
-grid-template-columns: 1fr 1fr;
-grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
-background-color: aqua;
+grid-template-columns: 50% 50%;
+grid-template-rows: 10% 20% 25% 30% 5% ;
+background-color: rgb(38, 107, 107);
 }
+
 header{
     grid-area: hd;
+    background-color: aquamarine;
 }
 nav{
     grid-area: nv;
     background-color: aqua;
 }
 section{
-background-color: aqua;
-}
-.sec1{
+background-color: #FFFFE5;
 grid-area: se1;
 
 }
-.sec2{
-    grid-area:se2;
+.imga{
+    background-color: aquamarine;
+    margin-bottom: 15px;
+    height: 150px;
+}
+.sec1{
+color: #FFFFE5;;
+border-radius: 10px;
 
 }
-.sec3{
-    grid-area: sec3;
-   
-}
+
 div{
-    background-color: rebeccapurple;
+    background-color: #000B25;
 }
 
-.con1{
-    grid-area: co1;
+.container{
+    display: flex;
+
+    justify-content: center;
+    object-fit: cover;
+    flex-wrap: wrap;
+  
 }
-.con2{
-    grid-area: co2;
-}
-.con3{
-    grid-area: co3;
-}
-footer{
-    grid-area: ft;
+.sec1{
+    width: 250px;
+    height: 400px;
+    margin-left: 50px;
+    margin-right: 50px;
+    margin-top: 20px;
+    margin-bottom: 20px;
 }

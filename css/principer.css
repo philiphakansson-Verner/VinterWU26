@@ -20,33 +20,48 @@ header{
 }
 nav{
     grid-area: nv;
-    background-color: aqua;
+    background-color: aquamarine;
 }
 section{
 background-color: #FFFFE5;
 grid-area: se1;
 
 }
-.imga{
+.card-image{
     background-color: aquamarine;
     margin-bottom: 15px;
     height: 150px;
+    object-fit: cover;
+    
 }
-.sec1{
-color: #FFFFE5;;
-border-radius: 10px;
+.clock-1{
+background-image: url(/img/blandade\ klockor.jpg);
+background-size: cover;
+}
 
+.clock-2{
+    background-image: url(/img/9b0a230c6076ef58895034a16f1f711b.jpg);
+    background-size: cover;
+}
+.clock-3{
+    background-image: url(/img/ab6aa820de3f6381b1842ef38878f458.jpg);
+    background-size: cover;
 }
 
 div{
     background-color: #000B25;
+
 }
+div:hover{
+    size: 50px;
+}
+
 
 .container{
     display: flex;
 
     justify-content: center;
-    object-fit: cover;
+  
     flex-wrap: wrap;
   
 }
@@ -57,4 +72,6 @@ div{
     margin-right: 50px;
     margin-top: 20px;
     margin-bottom: 20px;
+    color: #FFFFE5;;
+border-radius: 10px;
 }

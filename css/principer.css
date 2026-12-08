@@ -1,3 +1,12 @@
+@font-face {
+    font-family: myFont;
+    src: url(/img/Atavian-REGULAR.otf); 
+  }
+  
+  p {
+    font-family: myFont; 
+  } 
+
 main{
 display: grid;
 grid-template-areas: 
@@ -50,6 +59,8 @@ background-size: cover;
 
 div{
     background-color: #000B25;
+   
+   
 
 }
 div:hover{
@@ -74,4 +85,8 @@ div:hover{
     margin-bottom: 20px;
     color: #FFFFE5;;
 border-radius: 10px;
+}
+
+.texti{
+ 
 }

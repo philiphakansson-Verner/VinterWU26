@@ -1,3 +1,12 @@
+@font-face {
+    font-family: myFont;
+    src: url(/img/Atavian-REGULAR.otf); 
+  }
+  
+  p {
+    font-family: myFont; 
+  } 
+
 body{
     background-color: #FFFFE5;
 }
@@ -30,6 +39,12 @@ nav{
 .content{
     grid-area: co;
     background-color: #FFFFE5;
+    background-image: url(/img/4a5fd5f5-f6fb-401b-9b66-3df3e8d55d1e.jpg);
+background-position: center;
+background-size: contain;
+background-repeat: no-repeat;
+
+
 }
 section{
     margin-right: 40px;
